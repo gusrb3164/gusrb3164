@@ -2,8 +2,8 @@
 
 Frontend Developer
 
-[hyungyu.app](https://hyungyu.app)
-[note](https://note.com/hyungyu)
+- [hyungyu.app](https://hyungyu.app)
+- [note](https://note.com/hyungyu)
 
 Others
 - [slimfont](https://chunmyung-team.github.io/slimfont)
